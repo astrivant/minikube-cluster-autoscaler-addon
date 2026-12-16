@@ -1,0 +1,7 @@
+{
+  "name": "Neutral engineering fallback",
+  "source": "No target project palette selected; this fallback makes no brand claim.",
+  "foreground": "#263748",
+  "background": "#FFFFFF",
+  "series": ["#366A87", "#407D61", "#A36636", "#795A91", "#996277", "#597878", "#767047"]
+}

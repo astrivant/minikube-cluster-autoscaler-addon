@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "hosts": [
+    {
+      "id": "github",
+      "provider": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "project",
+      "kind": "project",
+      "label": "astrivant/minikube-cluster-autoscaler-addon",
+      "host": "github",
+      "path": "astrivant/minikube-cluster-autoscaler-addon",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon",
+      "settings": {
+        "visibility": "public",
+        "source": "https://api.github.com/repos/astrivant/minikube-cluster-autoscaler-addon",
+        "observed_at": "2026-12-16T17:50:32.848315+00:00",
+        "expires_at": "2026-12-16T19:50:32.848315+00:00"
+      }
+    },
+    {
+      "id": "target",
+      "kind": "branch",
+      "label": "main",
+      "parent": "project",
+      "host": "github",
+      "revision": "adac4ebfc65f8fafb941f04f023b45b1d304c53f",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/tree/main"
+    },
+    {
+      "id": "feature",
+      "kind": "branch",
+      "label": "multilayer-prediction-study",
+      "parent": "project",
+      "host": "github",
+      "revision": "dd7dfa48f2ee166947632607ef4d89f7cc67c648",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/tree/multilayer-prediction-study",
+      "work": "done",
+      "present": false
+    },
+    {
+      "id": "review",
+      "kind": "review",
+      "label": "Match autoscaler images to Kubernetes minors and support Intel vfkit",
+      "parent": "project",
+      "host": "github",
+      "number": 30,
+      "revision": "dd7dfa48f2ee166947632607ef4d89f7cc67c648",
+      "state": "merged",
+      "draft": false,
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/30",
+      "source": "https://api.github.com/repos/astrivant/minikube-cluster-autoscaler-addon/pulls/30",
+      "work": "done"
+    }
+  ],
+  "links": [
+    {
+      "id": "source",
+      "source": "review",
+      "target": "feature",
+      "kind": "correlates",
+      "evidence": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/30",
+      "source_revision": "dd7dfa48f2ee166947632607ef4d89f7cc67c648",
+      "target_revision": "dd7dfa48f2ee166947632607ef4d89f7cc67c648"
+    },
+    {
+      "id": "base",
+      "source": "feature",
+      "target": "target",
+      "kind": "based_on",
+      "evidence": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/30",
+      "source_revision": "dd7dfa48f2ee166947632607ef4d89f7cc67c648",
+      "target_revision": "adac4ebfc65f8fafb941f04f023b45b1d304c53f"
+    }
+  ]
+}

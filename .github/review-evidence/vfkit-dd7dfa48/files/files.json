@@ -1,0 +1,695 @@
+{
+  "measurement": {
+    "base": "adac4ebfc65f8fafb941f04f023b45b1d304c53f",
+    "merge_base": "adac4ebfc65f8fafb941f04f023b45b1d304c53f",
+    "head": "dd7dfa48f2ee166947632607ef4d89f7cc67c648",
+    "classifier": "Pygments 2.21.0",
+    "deltas": [
+      {
+        "before": ".github/CODEOWNERS",
+        "after": ".github/CODEOWNERS",
+        "added": 13,
+        "deleted": 0
+      },
+      {
+        "before": ".github/workflows/ci.yml",
+        "after": ".github/workflows/ci.yml",
+        "added": 2,
+        "deleted": 2
+      },
+      {
+        "before": ".github/workflows/stage-build.yml",
+        "after": ".github/workflows/stage-build.yml",
+        "added": 3,
+        "deleted": 3
+      },
+      {
+        "before": ".github/workflows/stage-release.yml",
+        "after": ".github/workflows/stage-release.yml",
+        "added": 1,
+        "deleted": 1
+      },
+      {
+        "before": ".github/workflows/stage-test.yml",
+        "after": ".github/workflows/stage-test.yml",
+        "added": 7,
+        "deleted": 7
+      },
+      {
+        "before": ".go-version",
+        "after": ".go-version",
+        "added": 1,
+        "deleted": 1
+      },
+      {
+        "before": ".pre-commit-config.yaml",
+        "after": ".pre-commit-config.yaml",
+        "added": 6,
+        "deleted": 0
+      },
+      {
+        "before": "Dockerfile",
+        "after": "Dockerfile",
+        "added": 1,
+        "deleted": 1
+      },
+      {
+        "before": "README.md",
+        "after": "README.md",
+        "added": 3,
+        "deleted": 2
+      },
+      {
+        "before": "charts/minikube-cluster-autoscaler-addon/Chart.yaml",
+        "after": "charts/minikube-cluster-autoscaler-addon/Chart.yaml",
+        "added": 2,
+        "deleted": 2
+      },
+      {
+        "before": "charts/minikube-cluster-autoscaler-addon/README.md",
+        "after": "charts/minikube-cluster-autoscaler-addon/README.md",
+        "added": 34,
+        "deleted": 34
+      },
+      {
+        "before": "charts/minikube-cluster-autoscaler-addon/templates/validate-image.yaml",
+        "after": "charts/minikube-cluster-autoscaler-addon/templates/validate-image.yaml",
+        "added": 12,
+        "deleted": 0
+      },
+      {
+        "before": "charts/minikube-cluster-autoscaler-addon/values.schema.constraints.json",
+        "after": "charts/minikube-cluster-autoscaler-addon/values.schema.constraints.json",
+        "added": 1,
+        "deleted": 1
+      },
+      {
+        "before": "charts/minikube-cluster-autoscaler-addon/values.schema.json",
+        "after": "charts/minikube-cluster-autoscaler-addon/values.schema.json",
+        "added": 2,
+        "deleted": 2
+      },
+      {
+        "before": "charts/minikube-cluster-autoscaler-addon/values.yaml",
+        "after": "charts/minikube-cluster-autoscaler-addon/values.yaml",
+        "added": 1,
+        "deleted": 1
+      },
+      {
+        "before": "docs/minikube-integration.md",
+        "after": "docs/minikube-integration.md",
+        "added": 28,
+        "deleted": 3
+      },
+      {
+        "before": "docs/releases.md",
+        "after": "docs/releases.md",
+        "added": 8,
+        "deleted": 0
+      },
+      {
+        "before": "go.mod",
+        "after": "go.mod",
+        "added": 4,
+        "deleted": 4
+      },
+      {
+        "before": "go.sum",
+        "after": "go.sum",
+        "added": 6,
+        "deleted": 6
+      },
+      {
+        "before": "pkg/addon/addon.go",
+        "after": "pkg/addon/addon.go",
+        "added": 19,
+        "deleted": 2
+      },
+      {
+        "before": "pkg/addon/backend.go",
+        "after": "pkg/addon/backend.go",
+        "added": 31,
+        "deleted": 9
+      },
+      {
+        "before": "pkg/addon/bridge.go",
+        "after": "pkg/addon/bridge.go",
+        "added": 8,
+        "deleted": 1
+      },
+      {
+        "before": "pkg/addon/config.go",
+        "after": "pkg/addon/config.go",
+        "added": 1,
+        "deleted": 0
+      },
+      {
+        "before": "pkg/addon/platform_test.go",
+        "after": "pkg/addon/platform_test.go",
+        "added": 5,
+        "deleted": 0
+      },
+      {
+        "before": "pkg/addon/provider_test.go",
+        "after": "pkg/addon/provider_test.go",
+        "added": 64,
+        "deleted": 1
+      },
+      {
+        "before": "pkg/addon/rpc.go",
+        "after": "pkg/addon/rpc.go",
+        "added": 6,
+        "deleted": 3
+      },
+      {
+        "before": "pkg/addon/state.go",
+        "after": "pkg/addon/state.go",
+        "added": 36,
+        "deleted": 5
+      },
+      {
+        "before": "pkg/addon/versions.go",
+        "after": "pkg/addon/versions.go",
+        "added": 28,
+        "deleted": 0
+      },
+      {
+        "before": "pkg/addon/versions_test.go",
+        "after": "pkg/addon/versions_test.go",
+        "added": 27,
+        "deleted": 0
+      },
+      {
+        "before": "pkg/addon/windows_lifecycle_test.go",
+        "after": "pkg/addon/windows_lifecycle_test.go",
+        "added": 10,
+        "deleted": 0
+      },
+      {
+        "before": "scripts/addon.ps1",
+        "after": "scripts/addon.ps1",
+        "added": 4,
+        "deleted": 1
+      },
+      {
+        "before": "scripts/addon.sh",
+        "after": "scripts/addon.sh",
+        "added": 4,
+        "deleted": 0
+      },
+      {
+        "before": "scripts/chart-dependencies.sh",
+        "after": "scripts/chart-dependencies.sh",
+        "added": 56,
+        "deleted": 2
+      },
+      {
+        "before": "scripts/test-chart.py",
+        "after": "scripts/test-chart.py",
+        "added": 23,
+        "deleted": 4
+      },
+      {
+        "before": "tests/chart-dependencies.sh",
+        "after": "tests/chart-dependencies.sh",
+        "added": 106,
+        "deleted": 0
+      }
+    ],
+    "shares": [
+      {
+        "language": "Go",
+        "added": 235,
+        "deleted": 21
+      },
+      {
+        "language": "Bash",
+        "added": 166,
+        "deleted": 2
+      },
+      {
+        "language": "Markdown",
+        "added": 73,
+        "deleted": 39
+      },
+      {
+        "language": "YAML",
+        "added": 34,
+        "deleted": 16
+      },
+      {
+        "language": "Python",
+        "added": 23,
+        "deleted": 4
+      },
+      {
+        "language": "Unknown",
+        "added": 20,
+        "deleted": 7
+      },
+      {
+        "language": "Modula-2",
+        "added": 4,
+        "deleted": 4
+      },
+      {
+        "language": "JSON",
+        "added": 3,
+        "deleted": 3
+      },
+      {
+        "language": "PowerShell",
+        "added": 4,
+        "deleted": 1
+      },
+      {
+        "language": "Docker",
+        "added": 1,
+        "deleted": 1
+      }
+    ],
+    "excluded_root": ".github/review-evidence/"
+  },
+  "rows": [
+    {
+      "delta": {
+        "before": "tests/chart-dependencies.sh",
+        "after": "tests/chart-dependencies.sh",
+        "added": 106,
+        "deleted": 0
+      },
+      "description": "+106 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "charts/minikube-cluster-autoscaler-addon/README.md",
+        "after": "charts/minikube-cluster-autoscaler-addon/README.md",
+        "added": 34,
+        "deleted": 34
+      },
+      "description": "+34 added / -34 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/provider_test.go",
+        "after": "pkg/addon/provider_test.go",
+        "added": 64,
+        "deleted": 1
+      },
+      "description": "+64 added / -1 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "scripts/chart-dependencies.sh",
+        "after": "scripts/chart-dependencies.sh",
+        "added": 56,
+        "deleted": 2
+      },
+      "description": "+56 added / -2 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/state.go",
+        "after": "pkg/addon/state.go",
+        "added": 36,
+        "deleted": 5
+      },
+      "description": "+36 added / -5 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/backend.go",
+        "after": "pkg/addon/backend.go",
+        "added": 31,
+        "deleted": 9
+      },
+      "description": "+31 added / -9 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "docs/minikube-integration.md",
+        "after": "docs/minikube-integration.md",
+        "added": 28,
+        "deleted": 3
+      },
+      "description": "+28 added / -3 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/versions.go",
+        "after": "pkg/addon/versions.go",
+        "added": 28,
+        "deleted": 0
+      },
+      "description": "+28 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/versions_test.go",
+        "after": "pkg/addon/versions_test.go",
+        "added": 27,
+        "deleted": 0
+      },
+      "description": "+27 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "scripts/test-chart.py",
+        "after": "scripts/test-chart.py",
+        "added": 23,
+        "deleted": 4
+      },
+      "description": "+23 added / -4 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/addon.go",
+        "after": "pkg/addon/addon.go",
+        "added": 19,
+        "deleted": 2
+      },
+      "description": "+19 added / -2 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".github/workflows/stage-test.yml",
+        "after": ".github/workflows/stage-test.yml",
+        "added": 7,
+        "deleted": 7
+      },
+      "description": "+7 added / -7 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".github/CODEOWNERS",
+        "after": ".github/CODEOWNERS",
+        "added": 13,
+        "deleted": 0
+      },
+      "description": "+13 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "charts/minikube-cluster-autoscaler-addon/templates/validate-image.yaml",
+        "after": "charts/minikube-cluster-autoscaler-addon/templates/validate-image.yaml",
+        "added": 12,
+        "deleted": 0
+      },
+      "description": "+12 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "go.sum",
+        "after": "go.sum",
+        "added": 6,
+        "deleted": 6
+      },
+      "description": "+6 added / -6 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/windows_lifecycle_test.go",
+        "after": "pkg/addon/windows_lifecycle_test.go",
+        "added": 10,
+        "deleted": 0
+      },
+      "description": "+10 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/bridge.go",
+        "after": "pkg/addon/bridge.go",
+        "added": 8,
+        "deleted": 1
+      },
+      "description": "+8 added / -1 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/rpc.go",
+        "after": "pkg/addon/rpc.go",
+        "added": 6,
+        "deleted": 3
+      },
+      "description": "+6 added / -3 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "docs/releases.md",
+        "after": "docs/releases.md",
+        "added": 8,
+        "deleted": 0
+      },
+      "description": "+8 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "go.mod",
+        "after": "go.mod",
+        "added": 4,
+        "deleted": 4
+      },
+      "description": "+4 added / -4 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".github/workflows/stage-build.yml",
+        "after": ".github/workflows/stage-build.yml",
+        "added": 3,
+        "deleted": 3
+      },
+      "description": "+3 added / -3 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".pre-commit-config.yaml",
+        "after": ".pre-commit-config.yaml",
+        "added": 6,
+        "deleted": 0
+      },
+      "description": "+6 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "README.md",
+        "after": "README.md",
+        "added": 3,
+        "deleted": 2
+      },
+      "description": "+3 added / -2 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/platform_test.go",
+        "after": "pkg/addon/platform_test.go",
+        "added": 5,
+        "deleted": 0
+      },
+      "description": "+5 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "scripts/addon.ps1",
+        "after": "scripts/addon.ps1",
+        "added": 4,
+        "deleted": 1
+      },
+      "description": "+4 added / -1 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".github/workflows/ci.yml",
+        "after": ".github/workflows/ci.yml",
+        "added": 2,
+        "deleted": 2
+      },
+      "description": "+2 added / -2 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "charts/minikube-cluster-autoscaler-addon/Chart.yaml",
+        "after": "charts/minikube-cluster-autoscaler-addon/Chart.yaml",
+        "added": 2,
+        "deleted": 2
+      },
+      "description": "+2 added / -2 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "charts/minikube-cluster-autoscaler-addon/values.schema.json",
+        "after": "charts/minikube-cluster-autoscaler-addon/values.schema.json",
+        "added": 2,
+        "deleted": 2
+      },
+      "description": "+2 added / -2 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "scripts/addon.sh",
+        "after": "scripts/addon.sh",
+        "added": 4,
+        "deleted": 0
+      },
+      "description": "+4 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".github/workflows/stage-release.yml",
+        "after": ".github/workflows/stage-release.yml",
+        "added": 1,
+        "deleted": 1
+      },
+      "description": "+1 added / -1 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".go-version",
+        "after": ".go-version",
+        "added": 1,
+        "deleted": 1
+      },
+      "description": "+1 added / -1 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "Dockerfile",
+        "after": "Dockerfile",
+        "added": 1,
+        "deleted": 1
+      },
+      "description": "+1 added / -1 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "charts/minikube-cluster-autoscaler-addon/values.schema.constraints.json",
+        "after": "charts/minikube-cluster-autoscaler-addon/values.schema.constraints.json",
+        "added": 1,
+        "deleted": 1
+      },
+      "description": "+1 added / -1 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "charts/minikube-cluster-autoscaler-addon/values.yaml",
+        "after": "charts/minikube-cluster-autoscaler-addon/values.yaml",
+        "added": 1,
+        "deleted": 1
+      },
+      "description": "+1 added / -1 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": "pkg/addon/config.go",
+        "after": "pkg/addon/config.go",
+        "added": 1,
+        "deleted": 0
+      },
+      "description": "+1 added / -0 removed",
+      "kind": "diff"
+    }
+  ],
+  "pages": [
+    {
+      "file": "files-001.png",
+      "paths": [
+        "tests/chart-dependencies.sh",
+        "charts/minikube-cluster-autoscaler-addon/README.md",
+        "pkg/addon/provider_test.go",
+        "scripts/chart-dependencies.sh",
+        "pkg/addon/state.go",
+        "pkg/addon/backend.go",
+        "docs/minikube-integration.md",
+        "pkg/addon/versions.go",
+        "pkg/addon/versions_test.go",
+        "scripts/test-chart.py"
+      ],
+      "sha256": "4811e177f180222099e01783a7ce6b70af4c4e566df47a7327bad04221111e8c"
+    },
+    {
+      "file": "files-002.png",
+      "paths": [
+        "pkg/addon/addon.go",
+        ".github/workflows/stage-test.yml",
+        ".github/CODEOWNERS",
+        "charts/minikube-cluster-autoscaler-addon/templates/validate-image.yaml",
+        "go.sum",
+        "pkg/addon/windows_lifecycle_test.go",
+        "pkg/addon/bridge.go",
+        "pkg/addon/rpc.go",
+        "docs/releases.md",
+        "go.mod"
+      ],
+      "sha256": "c94b0dfc0873807a9582a91f1635f2c5344d256a9bd7039f3af5d1d219180068"
+    },
+    {
+      "file": "files-003.png",
+      "paths": [
+        ".github/workflows/stage-build.yml",
+        ".pre-commit-config.yaml",
+        "README.md",
+        "pkg/addon/platform_test.go",
+        "scripts/addon.ps1",
+        ".github/workflows/ci.yml",
+        "charts/minikube-cluster-autoscaler-addon/Chart.yaml",
+        "charts/minikube-cluster-autoscaler-addon/values.schema.json",
+        "scripts/addon.sh",
+        ".github/workflows/stage-release.yml"
+      ],
+      "sha256": "1d4efe5d34bd2f4596375559801131b054242a13f9ccde4cfa95f7212341f26b"
+    },
+    {
+      "file": "files-004.png",
+      "paths": [
+        ".go-version",
+        "Dockerfile",
+        "charts/minikube-cluster-autoscaler-addon/values.schema.constraints.json",
+        "charts/minikube-cluster-autoscaler-addon/values.yaml",
+        "pkg/addon/config.go"
+      ],
+      "sha256": "8e701e1fe1a5adef791884aa03bba2ef313e1fd63cf64333484f46c91520097d"
+    }
+  ],
+  "projection": {
+    "version": "file-pages/1",
+    "max_rows": 10
+  },
+  "palette_sha256": "149d8efaef55c657d889c6507a76ecd624947bca2f37b3fa359841a21f2b5147",
+  "matplotlib": "3.11.2",
+  "description_inputs": {},
+  "intent_checked_at": null,
+  "model_calls": 0
+}

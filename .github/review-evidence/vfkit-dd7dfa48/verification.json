@@ -1,0 +1,26 @@
+{
+  "source": {
+    "repository": "astrivant/minikube-cluster-autoscaler-addon",
+    "base": "adac4ebfc65f8fafb941f04f023b45b1d304c53f",
+    "head": "dd7dfa48f2ee166947632607ef4d89f7cc67c648",
+    "merged_as": "254cfd7931304e7d9c72cb16b4e995b4de78cdf1",
+    "excluded_root": ".github/review-evidence/",
+    "scope": "Exact root excluded before aggregation; cross-boundary source moves retained."
+  },
+  "generated": [
+    "language",
+    "complete-files",
+    "work",
+    "explicit-unavailable-intent"
+  ],
+  "files": {
+    "count": 35,
+    "pages": 4,
+    "order": "descending added plus deleted lines, then path alphabetically",
+    "coverage": "Every source path appears exactly once"
+  },
+  "palette_sha256": "149d8efaef55c657d889c6507a76ecd624947bca2f37b3fa359841a21f2b5147",
+  "intent": "Canonical source-bound intent is unavailable because this repository is unenrolled; no purpose was inferred.",
+  "model_calls": 0,
+  "inspection": "Mechanical source, scope, ordering, coverage, hash and disclosure checks only; no image inspection."
+}
