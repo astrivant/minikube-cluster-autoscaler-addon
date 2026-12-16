@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "hosts": [
+    {
+      "id": "github",
+      "provider": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "project",
+      "kind": "project",
+      "label": "astrivant/minikube-cluster-autoscaler-addon",
+      "host": "github",
+      "path": "astrivant/minikube-cluster-autoscaler-addon",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon",
+      "settings": {
+        "visibility": "public",
+        "source": "https://api.github.com/repos/astrivant/minikube-cluster-autoscaler-addon",
+        "observed_at": "2026-12-16T19:43:25.498179+00:00",
+        "expires_at": "2026-12-16T21:43:25.498179+00:00"
+      }
+    },
+    {
+      "id": "main",
+      "kind": "branch",
+      "label": "main",
+      "parent": "project",
+      "host": "github",
+      "revision": "56ceebfc2bbec38ad3cadbd7f6f6f846e56063f7",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/tree/main"
+    },
+    {
+      "id": "feature",
+      "kind": "branch",
+      "label": "dependabot/github_actions/azure/setup-helm-5.1.0",
+      "parent": "project",
+      "host": "github",
+      "revision": "83a7155d0136a52562996c8071b4343c4815e2a2",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/tree/dependabot/github_actions/azure/setup-helm-5.1.0",
+      "work": "active"
+    },
+    {
+      "id": "review",
+      "kind": "review",
+      "label": "Upgrade setup-helm to the pinned v5.1.0 release",
+      "parent": "project",
+      "host": "github",
+      "number": 27,
+      "revision": "83a7155d0136a52562996c8071b4343c4815e2a2",
+      "state": "open",
+      "draft": false,
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/27",
+      "work": "review"
+    },
+    {
+      "id": "review31",
+      "kind": "review",
+      "label": "Bump astrivant/hypothesis-helm from 1.3.5 to 2.0.0",
+      "parent": "project",
+      "host": "github",
+      "number": 31,
+      "revision": "d225d5815187ab444e86a9410dbdfe23ced68bd8",
+      "state": "merged",
+      "draft": false,
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/31",
+      "work": "done"
+    }
+  ],
+  "links": [
+    {
+      "id": "base",
+      "source": "feature",
+      "target": "main",
+      "kind": "based_on",
+      "evidence": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/27",
+      "source_revision": "83a7155d0136a52562996c8071b4343c4815e2a2",
+      "target_revision": "56ceebfc2bbec38ad3cadbd7f6f6f846e56063f7"
+    },
+    {
+      "id": "review-source",
+      "source": "review",
+      "target": "feature",
+      "kind": "correlates",
+      "evidence": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/27",
+      "source_revision": "83a7155d0136a52562996c8071b4343c4815e2a2",
+      "target_revision": "83a7155d0136a52562996c8071b4343c4815e2a2"
+    },
+    {
+      "id": "validated-after-31",
+      "source": "review",
+      "target": "review31",
+      "kind": "correlates",
+      "evidence": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/27",
+      "source_revision": "83a7155d0136a52562996c8071b4343c4815e2a2",
+      "target_revision": "d225d5815187ab444e86a9410dbdfe23ced68bd8"
+    }
+  ]
+}
