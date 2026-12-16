@@ -29,6 +29,13 @@ repos:
         types: [python]
   - repo: local
     hooks:
+      - id: workflow-credentials
+        name: Coverage workflow credential regression
+        entry: python tests/test_workflow_credentials.py
+        language: python
+        additional_dependencies: [PyYAML==6.0.3]
+        pass_filenames: false
+        files: '^(\.github/workflows/ci\.yml|tests/test_workflow_credentials\.py)$'
       - id: chart-docs
         name: Generate chart documentation and schemas
         entry: make chart-docs

@@ -80,10 +80,11 @@ jobs:
       group: coverage-badge
       cancel-in-progress: false
     steps:
-      # Match the direct-header credentials used by the badge action's checkout.
+      # Let the badge action's nested checkout own Git authentication.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ needs.source.outputs.sha }}
+          persist-credentials: false
       - uses: actions/setup-python@v7
         with:
           python-version: '3.13'
