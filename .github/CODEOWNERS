@@ -6,3 +6,8 @@
 /tests/chart-dependencies.sh @emmeowzing
 /.pre-commit-config.yaml @emmeowzing
 /docs/releases.md @emmeowzing
+/.go-version @emmeowzing
+/go.mod @emmeowzing
+/go.sum @emmeowzing
+/Dockerfile @emmeowzing
+/README.md @emmeowzing
