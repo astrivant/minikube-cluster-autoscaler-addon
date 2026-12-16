@@ -78,6 +78,12 @@ repos:
         language: system
         pass_filenames: false
         files: '(\.go$|^go\.(mod|sum)$)'
+      - id: chart-dependency-recovery
+        name: Chart dependency recovery regression
+        entry: bash tests/chart-dependencies.sh
+        language: system
+        pass_filenames: false
+        files: '^(scripts/chart-dependencies\.sh|tests/chart-dependencies\.sh)$'
       - id: shellcheck
         name: ShellCheck
         entry: shellcheck

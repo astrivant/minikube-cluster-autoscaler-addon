@@ -50,6 +50,14 @@ Default-branch pushes combine statement coverage across all four host targets an
 publish `gh-pages/badges/coverage.svg`. Generated protobufs are excluded. The
 README badge links to the CI run history.
 
+Chart preparation uses the committed `Chart.lock` and project-local Helm repository
+configuration. HTTP 408, 429, 500, 502, 503, 504 and the observed 618 download
+failure, timeouts, connection resets, unexpected EOF and DNS lookup failures receive
+at most three attempts, with two-second and four-second backoff. Other failures
+stop immediately. Helm retains its request timeout and CI's job timeout still applies.
+Run `bash scripts/chart-dependencies.sh --debug` for attempt diagnostics on stderr;
+`bash tests/chart-dependencies.sh` exercises recovery and failure paths offline.
+
 ## Publish
 
 ```bash
