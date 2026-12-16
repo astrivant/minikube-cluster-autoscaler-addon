@@ -1,0 +1,123 @@
+{
+  "measurement": {
+    "base": "fa85a3ac1c2d1fdc6d8fe46286ffe742370a50bd",
+    "merge_base": "fa85a3ac1c2d1fdc6d8fe46286ffe742370a50bd",
+    "head": "83906a89ace473105639913fb68904c3a4d191c7",
+    "classifier": "Pygments 2.21.0",
+    "deltas": [
+      {
+        "before": ".github/CODEOWNERS",
+        "after": ".github/CODEOWNERS",
+        "added": 12,
+        "deleted": 10
+      },
+      {
+        "before": ".github/workflows/stage-build.yml",
+        "after": ".github/workflows/stage-build.yml",
+        "added": 1,
+        "deleted": 1
+      },
+      {
+        "before": ".github/workflows/stage-test.yml",
+        "after": ".github/workflows/stage-test.yml",
+        "added": 2,
+        "deleted": 2
+      }
+    ],
+    "shares": [
+      {
+        "language": "Unknown",
+        "added": 12,
+        "deleted": 10
+      },
+      {
+        "language": "YAML",
+        "added": 3,
+        "deleted": 3
+      }
+    ],
+    "excluded_root": ".github/review-evidence/"
+  },
+  "rows": [
+    {
+      "delta": {
+        "before": ".github/CODEOWNERS",
+        "after": ".github/CODEOWNERS",
+        "added": 12,
+        "deleted": 10
+      },
+      "description": "+12 added / -10 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".github/workflows/stage-test.yml",
+        "after": ".github/workflows/stage-test.yml",
+        "added": 2,
+        "deleted": 2
+      },
+      "description": "+2 added / -2 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".github/workflows/stage-build.yml",
+        "after": ".github/workflows/stage-build.yml",
+        "added": 1,
+        "deleted": 1
+      },
+      "description": "+1 added / -1 removed",
+      "kind": "diff"
+    }
+  ],
+  "pages": [
+    {
+      "file": "files-001.png",
+      "paths": [
+        ".github/CODEOWNERS",
+        ".github/workflows/stage-test.yml",
+        ".github/workflows/stage-build.yml"
+      ],
+      "sha256": "3ee31c7c6baab02b57d98724e2ca9d56e1d34ac38791f18e0177061ca11931d7"
+    }
+  ],
+  "projection": {
+    "version": "directory-partition/1",
+    "max_rows": 10,
+    "height_inches": 4.8,
+    "groups": [
+      {
+        "label": ".github/CODEOWNERS",
+        "paths": [
+          ".github/CODEOWNERS"
+        ],
+        "added": 12,
+        "deleted": 10,
+        "binary": 0
+      },
+      {
+        "label": ".github/workflows/stage-test.yml",
+        "paths": [
+          ".github/workflows/stage-test.yml"
+        ],
+        "added": 2,
+        "deleted": 2,
+        "binary": 0
+      },
+      {
+        "label": ".github/workflows/stage-build.yml",
+        "paths": [
+          ".github/workflows/stage-build.yml"
+        ],
+        "added": 1,
+        "deleted": 1,
+        "binary": 0
+      }
+    ]
+  },
+  "palette_sha256": "149d8efaef55c657d889c6507a76ecd624947bca2f37b3fa359841a21f2b5147",
+  "matplotlib": "3.11.2",
+  "description_inputs": {},
+  "intent_checked_at": null,
+  "model_calls": 0
+}

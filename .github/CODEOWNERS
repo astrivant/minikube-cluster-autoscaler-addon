@@ -1,4 +1,5 @@
 /.github/CODEOWNERS @emmeowzing
+/.github/review-evidence/setup-helm/83906a89ace4/ @emmeowzing
 /.github/workflows/ci.yml @emmeowzing
 /.github/workflows/stage-build.yml @emmeowzing
 /.github/workflows/stage-test.yml @emmeowzing

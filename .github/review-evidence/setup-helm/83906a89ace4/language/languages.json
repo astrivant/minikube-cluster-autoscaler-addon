@@ -1,0 +1,43 @@
+{
+  "measurement": {
+    "base": "fa85a3ac1c2d1fdc6d8fe46286ffe742370a50bd",
+    "merge_base": "fa85a3ac1c2d1fdc6d8fe46286ffe742370a50bd",
+    "head": "83906a89ace473105639913fb68904c3a4d191c7",
+    "classifier": "Pygments 2.21.0",
+    "deltas": [
+      {
+        "before": ".github/CODEOWNERS",
+        "after": ".github/CODEOWNERS",
+        "added": 12,
+        "deleted": 10
+      },
+      {
+        "before": ".github/workflows/stage-build.yml",
+        "after": ".github/workflows/stage-build.yml",
+        "added": 1,
+        "deleted": 1
+      },
+      {
+        "before": ".github/workflows/stage-test.yml",
+        "after": ".github/workflows/stage-test.yml",
+        "added": 2,
+        "deleted": 2
+      }
+    ],
+    "shares": [
+      {
+        "language": "Unknown",
+        "added": 12,
+        "deleted": 10
+      },
+      {
+        "language": "YAML",
+        "added": 3,
+        "deleted": 3
+      }
+    ],
+    "excluded_root": ".github/review-evidence/"
+  },
+  "palette_sha256": "149d8efaef55c657d889c6507a76ecd624947bca2f37b3fa359841a21f2b5147",
+  "matplotlib": "3.11.2"
+}

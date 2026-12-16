@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "comparison": {
+    "base": "fa85a3ac1c2d1fdc6d8fe46286ffe742370a50bd",
+    "head": "83906a89ace473105639913fb68904c3a4d191c7",
+    "merge_base": "fa85a3ac1c2d1fdc6d8fe46286ffe742370a50bd"
+  },
+  "files": 3,
+  "added": 15,
+  "deleted": 13,
+  "binary_files": 0,
+  "file_pages": 1,
+  "full_file_embed_width": "100%",
+  "excluded_root": ".github/review-evidence/",
+  "intent_coverage": "unavailable: native-operation-unavailable",
+  "intent_directory": "5b787428a847bb0d078d7add17da79b437838a782a9ce1fec206d34197d2729a",
+  "model_calls": 0,
+  "palette_sha256": "149d8efaef55c657d889c6507a76ecd624947bca2f37b3fa359841a21f2b5147",
+  "validation_runs": [
+    "https://github.com/astrivant/minikube-cluster-autoscaler-addon/actions/runs/49882294485",
+    "https://github.com/astrivant/minikube-cluster-autoscaler-addon/actions/runs/49882272211"
+  ],
+  "merge_acceptance": "Pending target refresh after PR31 and separate exact-head approval"
+}
