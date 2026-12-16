@@ -1,0 +1,13 @@
+/pkg/addon/backend.go @emmeowzing
+/pkg/addon/platform_test.go @emmeowzing
+/docs/minikube-integration.md @emmeowzing
+/.github/CODEOWNERS @emmeowzing
+/scripts/chart-dependencies.sh @emmeowzing
+/tests/chart-dependencies.sh @emmeowzing
+/.pre-commit-config.yaml @emmeowzing
+/docs/releases.md @emmeowzing
+/.go-version @emmeowzing
+/go.mod @emmeowzing
+/go.sum @emmeowzing
+/Dockerfile @emmeowzing
+/README.md @emmeowzing
