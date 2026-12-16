@@ -1,0 +1,115 @@
+{
+  "measurement": {
+    "base": "254cfd7931304e7d9c72cb16b4e995b4de78cdf1",
+    "merge_base": "254cfd7931304e7d9c72cb16b4e995b4de78cdf1",
+    "head": "7528b87aa74115f807d8e6eb550799c5f6cc1406",
+    "classifier": "Pygments 2.21.0",
+    "deltas": [
+      {
+        "before": ".github/CODEOWNERS",
+        "after": ".github/CODEOWNERS",
+        "added": 2,
+        "deleted": 0
+      },
+      {
+        "before": ".github/workflows/ci.yml",
+        "after": ".github/workflows/ci.yml",
+        "added": 2,
+        "deleted": 1
+      },
+      {
+        "before": ".pre-commit-config.yaml",
+        "after": ".pre-commit-config.yaml",
+        "added": 7,
+        "deleted": 0
+      },
+      {
+        "before": "tests/test_workflow_credentials.py",
+        "after": "tests/test_workflow_credentials.py",
+        "added": 59,
+        "deleted": 0
+      }
+    ],
+    "shares": [
+      {
+        "language": "Python",
+        "added": 59,
+        "deleted": 0
+      },
+      {
+        "language": "YAML",
+        "added": 9,
+        "deleted": 1
+      },
+      {
+        "language": "Unknown",
+        "added": 2,
+        "deleted": 0
+      }
+    ],
+    "excluded_root": ".github/review-evidence/"
+  },
+  "rows": [
+    {
+      "delta": {
+        "before": "tests/test_workflow_credentials.py",
+        "after": "tests/test_workflow_credentials.py",
+        "added": 59,
+        "deleted": 0
+      },
+      "description": "+59 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".pre-commit-config.yaml",
+        "after": ".pre-commit-config.yaml",
+        "added": 7,
+        "deleted": 0
+      },
+      "description": "+7 added / -0 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".github/workflows/ci.yml",
+        "after": ".github/workflows/ci.yml",
+        "added": 2,
+        "deleted": 1
+      },
+      "description": "+2 added / -1 removed",
+      "kind": "diff"
+    },
+    {
+      "delta": {
+        "before": ".github/CODEOWNERS",
+        "after": ".github/CODEOWNERS",
+        "added": 2,
+        "deleted": 0
+      },
+      "description": "+2 added / -0 removed",
+      "kind": "diff"
+    }
+  ],
+  "pages": [
+    {
+      "file": "files-001.png",
+      "paths": [
+        "tests/test_workflow_credentials.py",
+        ".pre-commit-config.yaml",
+        ".github/workflows/ci.yml",
+        ".github/CODEOWNERS"
+      ],
+      "sha256": "5961eefe5fdcdfde7194bdf4a59181f9141ec7b23658ee5ef6635fab4ea9eb91"
+    }
+  ],
+  "projection": {
+    "version": "file-pages/1",
+    "max_rows": 10
+  },
+  "palette_sha256": "149d8efaef55c657d889c6507a76ecd624947bca2f37b3fa359841a21f2b5147",
+  "matplotlib": "3.11.2",
+  "description_inputs": {},
+  "intent_checked_at": null,
+  "model_calls": 0
+}

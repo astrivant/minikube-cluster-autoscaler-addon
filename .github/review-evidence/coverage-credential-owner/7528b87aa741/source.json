@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "comparison": {
+    "base": "254cfd7931304e7d9c72cb16b4e995b4de78cdf1",
+    "head": "7528b87aa74115f807d8e6eb550799c5f6cc1406",
+    "merge_base": "254cfd7931304e7d9c72cb16b4e995b4de78cdf1"
+  },
+  "files": 4,
+  "added": 70,
+  "deleted": 1,
+  "binary_files": 0,
+  "file_pages": 1,
+  "full_file_embed_width": "100%",
+  "excluded_root": ".github/review-evidence/",
+  "intent_coverage": "unavailable: native-operation-unavailable",
+  "intent_directory": "0b2a90e0a23226e88c32d2b620b848603020c9894e85be84617b29954e0aec9c",
+  "model_calls": 0,
+  "palette_sha256": "149d8efaef55c657d889c6507a76ecd624947bca2f37b3fa359841a21f2b5147",
+  "predecessor": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/30",
+  "successor": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/33"
+}

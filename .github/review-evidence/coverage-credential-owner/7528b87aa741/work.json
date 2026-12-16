@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "hosts": [
+    {
+      "id": "github",
+      "provider": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "project",
+      "kind": "project",
+      "label": "astrivant/minikube-cluster-autoscaler-addon",
+      "host": "github",
+      "path": "astrivant/minikube-cluster-autoscaler-addon",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon",
+      "settings": {
+        "visibility": "public",
+        "source": "https://api.github.com/repos/astrivant/minikube-cluster-autoscaler-addon",
+        "observed_at": "2026-12-16T18:05:52.392287+00:00",
+        "expires_at": "2026-12-16T20:05:52.392287+00:00"
+      }
+    },
+    {
+      "id": "main",
+      "kind": "branch",
+      "label": "main",
+      "parent": "project",
+      "host": "github",
+      "revision": "254cfd7931304e7d9c72cb16b4e995b4de78cdf1",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/tree/main"
+    },
+    {
+      "id": "feature",
+      "kind": "branch",
+      "label": "fix/coverage-badge-credential-owner",
+      "parent": "project",
+      "host": "github",
+      "revision": "7528b87aa74115f807d8e6eb550799c5f6cc1406",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/tree/fix/coverage-badge-credential-owner",
+      "work": "active"
+    },
+    {
+      "id": "review33",
+      "kind": "review",
+      "label": "Fix duplicate Authorization headers in coverage badge checkout",
+      "parent": "project",
+      "host": "github",
+      "number": 33,
+      "revision": "7528b87aa74115f807d8e6eb550799c5f6cc1406",
+      "state": "open",
+      "draft": false,
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/33",
+      "source": "https://api.github.com/repos/astrivant/minikube-cluster-autoscaler-addon/pulls/33",
+      "work": "review"
+    },
+    {
+      "id": "review30",
+      "kind": "review",
+      "label": "Match autoscaler images to Kubernetes minors and support Intel vfkit",
+      "parent": "project",
+      "host": "github",
+      "number": 30,
+      "revision": "dd7dfa48f2ee166947632607ef4d89f7cc67c648",
+      "state": "merged",
+      "draft": false,
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/30",
+      "source": "https://api.github.com/repos/astrivant/minikube-cluster-autoscaler-addon/pulls/30",
+      "work": "done"
+    }
+  ],
+  "links": [
+    {
+      "id": "base",
+      "source": "feature",
+      "target": "main",
+      "kind": "based_on",
+      "evidence": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/33",
+      "source_revision": "7528b87aa74115f807d8e6eb550799c5f6cc1406",
+      "target_revision": "254cfd7931304e7d9c72cb16b4e995b4de78cdf1"
+    },
+    {
+      "id": "review-source",
+      "source": "review33",
+      "target": "feature",
+      "kind": "correlates",
+      "evidence": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/33",
+      "source_revision": "7528b87aa74115f807d8e6eb550799c5f6cc1406",
+      "target_revision": "7528b87aa74115f807d8e6eb550799c5f6cc1406"
+    },
+    {
+      "id": "follow-up-to-30",
+      "source": "review33",
+      "target": "review30",
+      "kind": "correlates",
+      "evidence": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/33",
+      "source_revision": "7528b87aa74115f807d8e6eb550799c5f6cc1406",
+      "target_revision": "dd7dfa48f2ee166947632607ef4d89f7cc67c648"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "pr33-follow-up",
+      "node": "review33",
+      "kind": "review_state",
+      "observed_at": "2026-12-16T18:05:52.392287+00:00",
+      "source": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/33",
+      "revision": "7528b87aa74115f807d8e6eb550799c5f6cc1406",
+      "outcome": "PR33 is the focused coverage-publication follow-up to merged PR30. Its branch is based on PR30 merged main revision 254cfd7931304e7d9c72cb16b4e995b4de78cdf1; correlation does not replace branch ancestry or assert a pending merge prerequisite."
+    }
+  ]
+}
