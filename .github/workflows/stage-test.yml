@@ -83,7 +83,7 @@ jobs:
               output.write(f"match={match}\n")
           PY
       - name: Test chart with hypothesis-helm
-        uses: astrivant/hypothesis-helm@dbc07922420fa38ddeead026f7c857eeaae66910 # v1.3.5
+        uses: astrivant/hypothesis-helm@d063d5f5b83046e382da5cb76c880fe1fded9a93 # v2.0.0
         with:
           chart: ${{ runner.temp }}/autoscaler-chart
           match: ${{ steps.chart-values.outputs.match }}
