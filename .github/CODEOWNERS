@@ -5,6 +5,8 @@
 /scripts/chart-dependencies.sh @emmeowzing
 /tests/chart-dependencies.sh @emmeowzing
 /.pre-commit-config.yaml @emmeowzing
+/.github/workflows/ci.yml @emmeowzing
+/tests/test_workflow_credentials.py @emmeowzing
 /docs/releases.md @emmeowzing
 /.go-version @emmeowzing
 /go.mod @emmeowzing
