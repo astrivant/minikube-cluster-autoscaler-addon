@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "hosts": [
+    {
+      "id": "github",
+      "provider": "github",
+      "url": "https://github.com"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "autoscaler",
+      "kind": "project",
+      "label": "Minikube cluster autoscaler addon",
+      "host": "github",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon",
+      "path": "astrivant/minikube-cluster-autoscaler-addon"
+    },
+    {
+      "id": "main",
+      "kind": "branch",
+      "label": "Accepted main",
+      "host": "github",
+      "parent": "autoscaler",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/tree/main",
+      "source": "refs/heads/main",
+      "revision": "aff05cbb4073511cfb5ec8e0fac0ee54c0b46b34"
+    },
+    {
+      "id": "go-cohort",
+      "kind": "branch",
+      "label": "Align Kubernetes clients and gRPC without lowering security floors",
+      "host": "github",
+      "parent": "autoscaler",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/tree/maintenance/go-dependency-cohort-20261220",
+      "source": "refs/heads/maintenance/go-dependency-cohort-20261220",
+      "state": "in-progress",
+      "work": "active"
+    },
+    {
+      "id": "review-22",
+      "kind": "review",
+      "label": "Kubernetes API machinery 0.37.2",
+      "number": 22,
+      "revision": "be3b5e6aabef706d68a9db0004d0a53916fde2a2",
+      "state": "open",
+      "work": "active",
+      "host": "github",
+      "parent": "autoscaler",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/22"
+    },
+    {
+      "id": "review-23",
+      "kind": "review",
+      "label": "Kubernetes API 0.37.2",
+      "number": 23,
+      "revision": "066db4471d6d9e38a7d656f86d4ba671ce331545",
+      "state": "open",
+      "work": "active",
+      "host": "github",
+      "parent": "autoscaler",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/23"
+    },
+    {
+      "id": "review-24",
+      "kind": "review",
+      "label": "gRPC 1.85.0",
+      "number": 24,
+      "revision": "c575e685a57d4b1dfd9f8c44195bf18e8ffaf863",
+      "state": "open",
+      "work": "active",
+      "host": "github",
+      "parent": "autoscaler",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/24"
+    },
+    {
+      "id": "review-25",
+      "kind": "review",
+      "label": "Kubernetes component helpers 0.37.2",
+      "number": 25,
+      "revision": "5d7ef0c3ed9e633c40596de0d1ab09d4c843459d",
+      "state": "open",
+      "work": "active",
+      "host": "github",
+      "parent": "autoscaler",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/25"
+    },
+    {
+      "id": "review-16",
+      "kind": "review",
+      "label": "Older x/sys update; main already selects 0.51.0",
+      "number": 16,
+      "revision": "40e2be2eae9d8edc0a9d9c559d6ec7c1b0d4f197",
+      "state": "open",
+      "work": "active",
+      "host": "github",
+      "parent": "autoscaler",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/16"
+    },
+    {
+      "id": "review-30",
+      "kind": "review",
+      "label": "Accepted security fixes and minor-aware autoscaler images",
+      "number": 30,
+      "revision": "254cfd7931304e7d9c72cb16b4e995b4de78cdf1",
+      "state": "merged",
+      "work": "done",
+      "host": "github",
+      "parent": "autoscaler",
+      "url": "https://github.com/astrivant/minikube-cluster-autoscaler-addon/pull/30"
+    }
+  ],
+  "links": [
+    {
+      "id": "cohort-base",
+      "kind": "based_on",
+      "source": "go-cohort",
+      "target": "main",
+      "target_revision": "aff05cbb4073511cfb5ec8e0fac0ee54c0b46b34",
+      "evidence": "Current main retains accepted security floors and the published setup action updates."
+    },
+    {
+      "id": "cohort-origin-22",
+      "kind": "correlates",
+      "source": "go-cohort",
+      "target": "review-22",
+      "evidence": "The combined module update includes this review's requested direct dependency version."
+    },
+    {
+      "id": "cohort-origin-23",
+      "kind": "correlates",
+      "source": "go-cohort",
+      "target": "review-23",
+      "evidence": "The combined module update includes this review's requested direct dependency version."
+    },
+    {
+      "id": "cohort-origin-24",
+      "kind": "correlates",
+      "source": "go-cohort",
+      "target": "review-24",
+      "evidence": "The combined module update includes this review's requested direct dependency version."
+    },
+    {
+      "id": "cohort-origin-25",
+      "kind": "correlates",
+      "source": "go-cohort",
+      "target": "review-25",
+      "evidence": "The combined module update includes this review's requested direct dependency version."
+    },
+    {
+      "id": "xsys-supersession",
+      "kind": "correlates",
+      "source": "review-16",
+      "target": "review-30",
+      "evidence": "Accepted main selects x/sys 0.51.0, above the older review's proposed 0.49.0; preserve that security floor."
+    }
+  ],
+  "evidence": [],
+  "scans": [],
+  "sight": {
+    "contexts": [],
+    "observations": [],
+    "resources": []
+  }
+}
