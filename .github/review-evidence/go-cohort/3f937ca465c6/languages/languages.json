@@ -1,0 +1,59 @@
+{
+  "measurement": {
+    "base": "aff05cbb4073511cfb5ec8e0fac0ee54c0b46b34",
+    "merge_base": "aff05cbb4073511cfb5ec8e0fac0ee54c0b46b34",
+    "head": "3f937ca465c6a8fb196a50234803fd825cbf8167",
+    "classifier": "Pygments 2.21.0",
+    "deltas": [
+      {
+        "before": ".github/work-graph.json",
+        "after": ".github/work-graph.json",
+        "added": 165,
+        "deleted": 0
+      },
+      {
+        "before": ".github/work-graph.md",
+        "after": ".github/work-graph.md",
+        "added": 64,
+        "deleted": 0
+      },
+      {
+        "before": "go.mod",
+        "after": "go.mod",
+        "added": 13,
+        "deleted": 14
+      },
+      {
+        "before": "go.sum",
+        "after": "go.sum",
+        "added": 32,
+        "deleted": 58
+      }
+    ],
+    "shares": [
+      {
+        "language": "JSON",
+        "added": 165,
+        "deleted": 0
+      },
+      {
+        "language": "Unknown",
+        "added": 32,
+        "deleted": 58
+      },
+      {
+        "language": "Markdown",
+        "added": 64,
+        "deleted": 0
+      },
+      {
+        "language": "Modula-2",
+        "added": 13,
+        "deleted": 14
+      }
+    ],
+    "excluded_root": ".github/review-evidence/"
+  },
+  "palette_sha256": "df3607dacd40a0c4dbfb4b0053752953f4b40d060401fe4e42a3d842f6a8a15c",
+  "matplotlib": "3.11.2"
+}
